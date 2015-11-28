@@ -71,15 +71,15 @@ Configure mailer components so Podium can send emails.
 
 # Podium Installation
 
-Go to the ```/podium``` url of your application. It should redirect you to the ```/podium/install``` url.
+Go to the ```/podium``` url of your application. It should redirect you to the ```/podium/install``` url.  
 Click **Start Podium Installation** button.
 
 Podium should create all database tables and prepare administrator account.
 
 # Podium Configuration
 
-Sign in to Podium using administrator account.
-Go to the Administration section and then click the Settings tab.
+Sign in to Podium using administrator account.  
+Go to the Administration section and then click the Settings tab.  
 Modify all necessary fields (make sure you set proper **Podium "From" email address** - otherwise there might be a problem with sending emails).
 
 # Cron job
