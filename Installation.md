@@ -3,13 +3,15 @@
 - Yii 2 (tested with 2.0.6)
 - PECL intl extension >= 2.0.0 (required by zelenin/slugifier)
 
-# Extension Installation
+# 6 STEPS INSTALLATION
+
+## 1. Extension Installation
 
 The preferred way to install Podium is through [Composer](https://getcomposer.org/).
 
 Run command ```php composer.phar require bizley/podium "*"``` or add ```"bizley/podium": "*"``` to the ```require``` section of your composer.json.
 
-# Extension Configuration
+## 2. Extension Configuration
 
 Update or add the following lines to your configuration file:
 
@@ -51,7 +53,7 @@ If you would like Podium to inherit user application's identity (so users signed
 
 Read more about this mode in [Inherited User Identity] section.
 
-# Extension Console Configuration
+## 3. Extension Console Configuration
 
 Update or add the following lines to your console configuration file:
 
@@ -83,20 +85,20 @@ Update or add the following lines to your console configuration file:
 
 Configure mailer components so Podium can send emails.
 
-# Podium Installation
+## 4. Podium Installation
 
 Go to the ```/podium``` url of your application. It will redirect you to the ```/podium/install``` url.  
 Click **Start Podium Installation** button.
 
 Podium will create all database tables and prepare administrator account.
 
-# Podium Configuration
+## 5. Podium Configuration
 
 Sign in to Podium using administrator account.  
 Go to the Administration section and then click the Settings tab.  
 Modify all necessary fields (make sure you set proper **Podium "From" email address** - otherwise there might be a problem with sending emails).
 
-# Cron job
+## 6. Cron job
 
 Add and customize the following cron job:
 
