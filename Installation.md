@@ -28,14 +28,28 @@ Update or add the following lines to your configuration file:
         'podium' => [
             'class' => 'bizley\podium\Module',
             'allowedIPs' => ['xxx.xxx.xxx.xxx'] // optional
-            'userComponent' => 'inherit', // optional
-            'adminId' => 1, // optional
         ],
     ],
 
-```allowedIPs``` add this option with your IP address if you want to run Podium installation on a remote server  
-```userComponent``` add this option with 'inherit' value if you **don't want** Podium to take over the User Identity handling (see [Inherited User Identity])  
-```adminId``` in case of 'userComponent' = 'inherit' add this option with ID of existing user that should be the main Podium administrator
+```allowedIPs``` add this option with your IP address if you want to run Podium installation on a remote server.
+
+With this configuration Podium takes care of user identity which means that users can register and sign in independently from the main application (and because of that user signed in to the application will not be signed in to the Podium and vice versa).
+
+If you would like Podium to inherit user application's identity (so users signed in to the application will be signed in to the Podium as well) set ```'podium'``` configuration key as following:
+
+    'podium' => [
+        'class' => 'bizley\podium\Module',
+        'allowedIPs' => ['xxx.xxx.xxx.xxx'] // optional
+        'userComponent' => 'inherit',
+        'adminId' => 1, // optional
+        'userPasswordField' => 'user_pass_hash', // optional
+    ],
+
+```userComponent``` with 'inherit' value tells Podium to inherit user identity  
+```adminId``` in case of 'userComponent' = 'inherit' add this option with ID of existing user that should be the main Podium administrator - in most cases it should be ID of your application's account  
+```userPasswordField``` in case of 'userComponent' = 'inherit' add this option with the name of database column storing user's password hash **if** it is not default ```password_hash```
+
+Read more about this mode in [Inherited User Identity] section.
 
 # Extension Console Configuration
 
@@ -71,10 +85,10 @@ Configure mailer components so Podium can send emails.
 
 # Podium Installation
 
-Go to the ```/podium``` url of your application. It should redirect you to the ```/podium/install``` url.  
+Go to the ```/podium``` url of your application. It will redirect you to the ```/podium/install``` url.  
 Click **Start Podium Installation** button.
 
-Podium should create all database tables and prepare administrator account.
+Podium will create all database tables and prepare administrator account.
 
 # Podium Configuration
 
