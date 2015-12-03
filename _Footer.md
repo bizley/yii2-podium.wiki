@@ -1,1 +1,1 @@
-yii2-podium | Yii 2 Forum module
+yii2-podium | Yii 2 Forum module | [Installation](https://github.com/bizley-code/yii2-podium/wiki/Installation)
