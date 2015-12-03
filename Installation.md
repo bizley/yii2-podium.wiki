@@ -1,7 +1,7 @@
 # Requirements
 
 - Yii 2 (tested with 2.0.6)
-- PECL intl extension >= 2.0.0 (required by zelenin/slugifier)
+- PECL intl extension >= 2.0.0 (required by [zelenin/slugifier](https://github.com/zelenin/slugifier))
 
 # 6 STEPS INSTALLATION
 
