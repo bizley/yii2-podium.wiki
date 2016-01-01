@@ -1,4 +1,4 @@
-# Welcome to the yii2-podium wiki!
+# Welcome to the Podium wiki!
 
         _/_/_/                    _/  _/                           
        _/    _/    _/_/      _/_/_/      _/    _/  _/_/_/  _/_/    
