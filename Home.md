@@ -1,1 +1,11 @@
-Welcome to the yii2-podium wiki!
+# Welcome to the yii2-podium wiki!
+
+        _/_/_/                    _/  _/                           
+       _/    _/    _/_/      _/_/_/      _/    _/  _/_/_/  _/_/    
+      _/_/_/    _/    _/  _/    _/  _/  _/    _/  _/    _/    _/   
+     _/        _/    _/  _/    _/  _/  _/    _/  _/    _/    _/    
+    _/          _/_/      _/_/_/  _/    _/_/_/  _/    _/    _/     
+
+## Table of contents
+1. [Installation](https://github.com/bizley/yii2-podium/wiki/1.-Installation)
+2. [Inherited User Identity](https://github.com/bizley/yii2-podium/wiki/2.-Inherited-User-Identity)
